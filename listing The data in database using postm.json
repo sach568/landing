@@ -1,0 +1,28 @@
+listing The data in database using postman
+Method:Get url: http://localhost:8000/api/form-submissions
+Method:Post url: http://localhost:8000/api/form-submissions
+{
+    "name": "Rahul Sharma",
+    "email": "rahul@gmail.com",
+    "phone": "9876543210",
+    "subject": "Job Application",
+    "message": "I want to apply for Laravel developer position."
+}
+
+Method: PUT URL: http://localhost:8000/api/form-submissions/1
+
+
+{
+    "message": "Record updated successfully!",
+    "data": {
+        "id": 1,
+        "name": "Rahul Kumar Sharma",
+        "email": "rahul.sharma@hotmail.com",
+        "phone": "9998887770",
+        "subject": "Updated Job Application",
+        "message": "I have 3 years of Laravel experience.",
+        "created_at": "2024-01-15T10:30:00.000000Z",
+        "updated_at": "2024-01-15T11:15:00.000000Z"
+    }
+}
+Method:DELETE url: http://localhost:8000/api/form-submissions/1
